@@ -1,0 +1,6 @@
+Project-2: MyBrand - Work Showcase and Contact Portal..
+
+Description: A personal portfolio site to display projects, testimonials, and services. 
+
+Objective: Understand professional personal branding, sectioning and modern UI creation.
+We will be also adding toggle between light and dark theme to the project.
